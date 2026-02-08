@@ -1,0 +1,19 @@
+{
+  "target_folder": "C:/Users/jgcxx/Downloads",
+
+  "delete_files": [
+    "Thumbs.db",
+    ".DS_Store"
+  ],
+
+  "delete_extensions": [
+    ".tmp",
+    ".log"
+  ],
+
+  "delete_folders": [
+    "__pycache__"
+  ],
+
+  "delete_empty_files": true
+}
